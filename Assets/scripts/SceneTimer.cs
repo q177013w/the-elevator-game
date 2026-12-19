@@ -25,6 +25,8 @@ public class SceneTimer : MonoBehaviour
     private void Update()
     {
         if (!isRunning) return;
+        if (sceneToLoad == "day1" && (Input.GetKeyDown(KeyCode.Escape) || Input.GetKeyDown(KeyCode.Space)))
+            timer = delaySeconds;
 
         timer += useUnscaledTime ? Time.unscaledDeltaTime : Time.deltaTime;
 

@@ -1,0 +1,82 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ae36c7c2c1d1ca44ab50d983e81ff94b, type: 3}
+  m_Name: Shift4
+  m_EditorClassIdentifier: LiftOperator::LiftOperator.ShiftPlan
+  title: "\u041F\u043E\u0441\u043B\u0435\u0434\u043D\u0438\u0439 \u0440\u0435\u0439\u0441"
+  briefing: "\u0414\u0435\u0432\u044F\u0442\u044C \u0432\u044B\u0437\u043E\u0432\u043E\u0432.
+    \u041D\u0430 \u0432\u0441\u044E \u0441\u043C\u0435\u043D\u0443 \u043E\u0434\u043D\u0430
+    \u0441\u0432\u0435\u0440\u043A\u0430 \u0441 \u0436\u0443\u0440\u043D\u0430\u043B\u043E\u043C.
+    \u041F\u0440\u0438 \u043E\u0431\u0440\u044B\u0432\u0435 \u043F\u0438\u0442\u0430\u043D\u0438\u044F
+    \u0436\u043C\u0438 R."
+  stops:
+  - variants:
+    - {fileID: 11400000, guid: 98c8fd79c46acbb43a0d7858afa11c66, type: 2}
+    redOutfit: 0
+    powerCut: 1
+    varyCoat: 1
+  - variants:
+    - {fileID: 11400000, guid: e4ddefdc5366cc545aeb9ba3d6941e2a, type: 2}
+    - {fileID: 11400000, guid: 8cc7ffac051e86041a6c900b248eed10, type: 2}
+    redOutfit: 0
+    powerCut: 0
+    varyCoat: 1
+  - variants:
+    - {fileID: 11400000, guid: ac3d1da1088bb894c9583ce4611523d5, type: 2}
+    - {fileID: 11400000, guid: 0358efd64c152d74aa9df0d957be10dc, type: 2}
+    redOutfit: 0
+    powerCut: 0
+    varyCoat: 0
+  - variants:
+    - {fileID: 11400000, guid: 70c9d9b47879d414fb03b2eb9e13d79d, type: 2}
+    redOutfit: 0
+    powerCut: 0
+    varyCoat: 0
+  - variants:
+    - {fileID: 11400000, guid: e8eff19382dcedf459f21ec20b3886ce, type: 2}
+    redOutfit: 0
+    powerCut: 0
+    varyCoat: 0
+  - variants:
+    - {fileID: 11400000, guid: 45314d59112dde14dafbe8de8c7f0a23, type: 2}
+    redOutfit: 0
+    powerCut: 1
+    varyCoat: 0
+  - variants:
+    - {fileID: 11400000, guid: 2affd46f0b8bc0c43b712cd1e9744d8d, type: 2}
+    - {fileID: 11400000, guid: 3285b7750343e924ab9ddb17ef010739, type: 2}
+    - {fileID: 11400000, guid: 3dca4449287621b4da830238715882ed, type: 2}
+    redOutfit: 0
+    powerCut: 0
+    varyCoat: 1
+  - variants:
+    - {fileID: 11400000, guid: e4b11d09cf30b5e47a901809d0a9e7cc, type: 2}
+    redOutfit: 0
+    powerCut: 1
+    varyCoat: 1
+  - variants:
+    - {fileID: 11400000, guid: 6c589f0ab898bbf4d8a9a3c63e0796f4, type: 2}
+    redOutfit: 0
+    powerCut: 0
+    varyCoat: 0
+  shuffle: 1
+  journalLimit: 1
+  decisionSeconds: 6.5
+  floorSeconds: 8
+  doorSeconds: 4.7
+  restartSeconds: 2.65
+  channelJitter: 2.08
+  replySeconds: 5.5
+  gazeGrace: 0.41
+  screenStart: 1.88
+  screenWindow: 0.83
+  secondsPerFloor: 0.36

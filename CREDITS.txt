@@ -1,0 +1,39 @@
+ЛИФТЁР   /   THE ELEVATOR GAME
+
+Использованы исходные двери, поручни, звуки прибытия и поездки из проекта the-elevator-game.
+Вступительная сцена и запись выключены из сборки.
+
+This work is based on “Elevator” (https://sketchfab.com/3d-models/elevator-221312f2fd7f47af8ba0003f4573f1dd)
+by ART_LOLL (https://sketchfab.com/evgenytvidov) under CC BY 4.0
+(https://creativecommons.org/licenses/by/4.0/).
+Changes include transforms, materials, lighting, door animation and new environment.
+
+Character geometry, rig weights and head morphs derived from MakeHuman Community
+https://github.com/makehumancommunity/makehuman/tree/master/makehuman/data
+CC0 https://www.makehumancommunity.org/about/license.html
+Assets and authors from https://static.makehumancommunity.org/assets/assetpacks.html
+Clothing and boots by Margaret Toigo (MRT), Suits 01, Shirts 01, Shoes 01.
+Hair 01 by MRT, culturalibre and the MakeHuman community.
+Long hair o4saken_long01 by 04saken, from Hair 01
+https://static.makehumancommunity.org/assets/assetpacks/hair01.html
+CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Adapted mesh, adjusted placement, material, texture import and tint.
+Skin colors sampled on meshes from Skins 01 and 02 by onlytheghosts and Mindfront.
+Eyebrows 01 by Mindfront. Model meshes fitted, posed, recolored and animated for Unity.
+CC0 terms https://creativecommons.org/publicdomain/zero/1.0/
+
+Озвучка синтезирована локально с помощью Piper. Реплики оригинальные.
+Voices from https://huggingface.co/rhasspy/piper-voices/tree/main/ru/ru_RU
+denis and dmitri, OHF Voice datasets, CC0.
+natasha, SOVA-TTS, http://dataset.sova.ai/SOVA-TTS/natasha
+CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Adaptations include voice synthesis, pitch, time, filtering, layering and echo.
+Original voice models are not distributed.
+
+Oswald — The Oswald Project Authors. https://github.com/googlefonts/OswaldFont
+PT Mono — ParaType. https://github.com/google/fonts/tree/main/ofl/ptmono
+DSEG7 Classic — keshikan. https://github.com/keshikan/DSEG
+SIL OFL texts are included in Assets/LiftOperator/Art/Fonts or Licenses in the Windows build.
+
+Menu background, fabric and surface atlases by OpenAI ImageGen based on the provided direction.
+Additional meshes, Unity materials, animations, ambience and sound effects authored for this project.
